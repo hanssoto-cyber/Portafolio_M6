@@ -1,0 +1,97 @@
+/* ── Variables ── */
+:root {
+    --color-primary: #4f46e5;
+    --color-danger:  #ef4444;
+    --color-card-bg: #1e1e2e;
+    --color-border:  #2e2e3e;
+    --color-text-muted: #a1a1aa;
+}
+
+/* ── General ── */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #0f0f1a;
+    color: #e4e4f0;
+}
+
+/* ── Navbar ── */
+.navbar {
+    background-color: #13131f !important;
+    border-bottom: 1px solid var(--color-border);
+    padding: 1rem 2rem;
+}
+
+.navbar-brand {
+    font-size: 1.3rem;
+    color: #fff !important;
+    letter-spacing: 0.5px;
+}
+
+/* ── Cards ── */
+.card {
+    background-color: var(--color-card-bg) !important;
+    border: 1px solid var(--color-border) !important;
+    border-radius: 12px;
+}
+
+/* ── Inputs ── */
+.form-control {
+    background-color: #2a2a3e;
+    border: 1px solid var(--color-border);
+    color: #e4e4f0;
+    border-radius: 8px;
+}
+
+.form-control:focus {
+    background-color: #2a2a3e;
+    border-color: var(--color-primary);
+    color: #e4e4f0;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.25);
+}
+
+/* ── Botones ── */
+.btn-primary {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+.btn-primary:hover {
+    background-color: #4338ca;
+    border-color: #4338ca;
+}
+
+.btn-danger {
+    background-color: var(--color-danger);
+    border-color: var(--color-danger);
+}
+
+.btn-danger:hover {
+    background-color: #dc2626;
+    border-color: #dc2626;
+}
+
+/* ── List group ── */
+.list-group-item {
+    border-color: var(--color-border) !important;
+    color: #e4e4f0;
+    padding: 0.85rem 1rem;
+}
+
+/* ── Home hero ── */
+.display-4 {
+    color: #ffffff;
+}
+
+/* ── Links ── */
+a {
+    color: #818cf8;
+}
+
+a:hover {
+    color: #a5b4fc;
+}
+
+/* ── Text muted ── */
+.text-secondary {
+    color: var(--color-text-muted) !important;
+}

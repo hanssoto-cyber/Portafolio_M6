@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+
+{% block title %}Mi Panel{% endblock %}
+
+{% block content %}
+    <div class="row justify-content-center">
+        <div class="col-md-7">
+            <h2 class="mb-4">Bienvenido, <strong>{{ user.username }}</strong> 👋</h2>
+
+            <div class="card bg-body-tertiary">
+                <div class="card-body p-4">
+                    <h5 class="card-title mb-3">Información de tu cuenta</h5>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item bg-transparent">
+                            <span class="text-secondary">Usuario:</span> {{ user.username }}
+                        </li>
+                        <li class="list-group-item bg-transparent">
+                            <span class="text-secondary">Fecha de registro:</span> {{ user.date_joined|date:"d/m/Y" }}
+                        </li>
+                        <li class="list-group-item bg-transparent">
+                            <span class="text-secondary">Último acceso:</span> {{ user.last_login|date:"d/m/Y H:i" }}
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mt-4">
+                <a href="/logout/" class="btn btn-danger">Cerrar sesión</a>
+            </div>
+        </div>
+    </div>
+{% endblock %}
